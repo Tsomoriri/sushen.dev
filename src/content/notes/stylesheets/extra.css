@@ -19,8 +19,12 @@
 
 body {
   background:
-    radial-gradient(circle at 8% 2%, rgb(255 194 77 / 0.1), transparent 24rem),
-    var(--md-default-bg-color);
+    radial-gradient(ellipse at 4% 12%, #e2ece5, transparent 45rem),
+    radial-gradient(ellipse at 92% 32%, #f1dec2, transparent 40rem),
+    #f7f3ea;
+  --paper-glass: rgb(255 253 246 / 92%);
+  --glass-edge: 1px solid rgb(81 77 62 / 17%);
+  --glass-shadow: 0 5px 24px rgb(55 48 29 / 8%), inset 0 1px white;
 }
 
 .md-header,
@@ -28,9 +32,39 @@ body {
   font-family: "Atkinson Hyperlegible Next", system-ui, sans-serif;
 }
 
-.md-header {
-  background: rgb(28 32 39 / 0.96);
-  backdrop-filter: blur(14px);
+.md-header.md-header--shadow, .md-header {
+  background: transparent;
+  box-shadow: none;
+  border: 0;
+  padding: .35rem .6rem;
+}
+.md-header__inner.md-grid, .md-footer-meta__inner.md-grid {
+  max-width: 82rem;
+  margin-inline: auto;
+  padding-inline: clamp(.6rem, 2vw, 1.4rem);
+  color: #252923;
+  background: var(--paper-glass);
+  border: var(--glass-edge);
+  border-radius: .8rem;
+  box-shadow: var(--glass-shadow);
+}
+@supports (backdrop-filter: blur(12px)) {
+  .md-header__inner.md-grid, .md-footer-meta__inner.md-grid {
+    background: rgb(255 253 246 / 84%);
+    backdrop-filter: blur(14px);
+  }
+}
+.md-content {
+  min-width: 0;
+  background: var(--paper-glass);
+  border: var(--glass-edge);
+  border-radius: .9rem;
+  box-shadow: var(--glass-shadow);
+}
+.md-content__inner.md-typeset {
+  max-width: 74ch;
+  margin-inline: auto;
+  padding: clamp(.9rem, 3vw, 2.2rem);
 }
 
 .md-header__title,
@@ -68,8 +102,25 @@ body {
   font-family: "Atkinson Hyperlegible Next", system-ui, sans-serif;
 }
 
+.md-footer, .md-footer-meta {
+  background: transparent;
+}
 .md-footer {
-  background: #1c2027;
+  padding: .8rem .6rem;
+  color: #41443e;
+}
+.md-footer .md-copyright, .md-footer .md-copyright__highlight,
+.md-footer .md-copyright a {
+  color: #41443e;
+}
+@media (min-width: 76.25em) {
+  .md-sidebar__scrollwrap {
+    background: rgb(255 253 246 / 78%);
+    border: var(--glass-edge);
+    border-radius: .7rem;
+    box-shadow: var(--glass-shadow);
+    padding-block: .5rem;
+  }
 }
 
 /* Topic shelves on the wiki landing page. */
