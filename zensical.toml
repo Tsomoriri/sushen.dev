@@ -10,6 +10,7 @@ use_directory_urls = true
 exclude_docs = "notes.json"
 draft_docs = "drafts/"
 extra_css = ["stylesheets/extra.css"]
+extra_javascript = ["radar.js"]
 nav = [
   { "Field Notes" = "index.md" },
   { "Applied AI" = [
@@ -25,16 +26,18 @@ nav = [
   { "Engineering Practice" = [
     { "What 500 problems and a 200-day streak taught me" = "leetcode-consistency.md" },
   ] },
-  { "Back to sushen.dev" = "https://www.sushen.dev/" },
+  { "Back to sushen.dev" = "/" },
 ]
 
 [project.extra]
-homepage = "https://www.sushen.dev/"
+homepage = "/"
 
 [project.theme]
+custom_dir = "wiki-theme"
 language = "en"
 font = false
 features = [
+  "navigation.footer",
   "navigation.instant",
   "navigation.tracking",
   "navigation.path",
@@ -50,7 +53,10 @@ primary = "custom"
 accent = "custom"
 
 [project.theme.icon]
-logo = "lucide/notebook-pen"
+logo = "radar/dial"
+search = "radar/search"
+previous = "radar/previous"
+next = "radar/next"
 
 [project.markdown_extensions]
 pymdownx.highlight.anchor_linenums = true

@@ -32,4 +32,4 @@ Working notes on engineering, applied AI, research and the habits that make tech
 
 ---
 
-[Return to sushen.dev](https://www.sushen.dev/)
+[Return to sushen.dev](/)
