@@ -102,6 +102,7 @@ dd{white-space:normal!important;overflow-wrap:anywhere}
 {% for post in collections.notes %}
 <x-import component-from-global-scope="SushenDevDesignSystem_801d0d.PostRow" date="{{ post.data.date | htmlDate }}" title="{{ post.data.title }}" kind="{{ post.data.kind or 'post' }}" reading-time="{{ post.data.readingTime or '' }}" href="{{ post.url }}" hint-size="100%,46px"></x-import>
 {% endfor %}
+<a href="/notes/" style="display:inline-flex;margin-top:var(--space-5);font:700 var(--text-sm)/1 var(--font-ui);letter-spacing:var(--track-label);text-transform:uppercase">Browse the notes wiki →</a>
 </div>
 </section>
 

@@ -1,5 +1,6 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
+  "installCommand": "npm ci && python3 -m pip install --user uv==0.11.17 && ln -sf \"$(python3 -m site --user-base)/bin/uv\" node_modules/.bin/uv",
   "buildCommand": "npm run build",
   "outputDirectory": "_site",
   "cleanUrls": true,

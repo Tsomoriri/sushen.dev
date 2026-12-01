@@ -5,7 +5,10 @@
   "type": "module",
   "scripts": {
     "dev": "eleventy --serve --port=4173",
-    "build": "eleventy"
+    "dev:wiki": "uv run zensical serve",
+    "build:site": "eleventy",
+    "build:wiki": "uv run zensical build",
+    "build": "npm run build:site && npm run build:wiki"
   },
   "devDependencies": {
     "@11ty/eleventy": "^3.1.2"

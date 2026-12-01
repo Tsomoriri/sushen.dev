@@ -1,0 +1,77 @@
+@import url("https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;600;700&family=Courier+Prime:wght@400;700&family=JetBrains+Mono:wght@400;500;700&family=Newsreader:opsz,wght@6..72,300;6..72,400;6..72,500&display=swap");
+
+:root > * {
+  --md-primary-fg-color: #1c2027;
+  --md-primary-fg-color--light: #262b34;
+  --md-primary-fg-color--dark: #0d0f13;
+  --md-accent-fg-color: #c97a0a;
+  --md-accent-fg-color--transparent: rgb(201 122 10 / 0.12);
+  --md-default-bg-color: #fffdf6;
+  --md-default-fg-color: #14171c;
+  --md-default-fg-color--light: #55534b;
+  --md-default-fg-color--lighter: #8c8a80;
+  --md-code-bg-color: #f3e8d2;
+  --md-code-fg-color: #1c2027;
+  --md-typeset-a-color: #976018;
+  --md-text-font: "Newsreader", ui-serif, Georgia, serif;
+  --md-code-font: "JetBrains Mono", ui-monospace, monospace;
+}
+
+body {
+  background:
+    radial-gradient(circle at 8% 2%, rgb(255 194 77 / 0.1), transparent 24rem),
+    var(--md-default-bg-color);
+}
+
+.md-header,
+.md-tabs {
+  font-family: "Atkinson Hyperlegible Next", system-ui, sans-serif;
+}
+
+.md-header {
+  background: rgb(28 32 39 / 0.96);
+  backdrop-filter: blur(14px);
+}
+
+.md-header__title,
+.md-nav__title,
+.md-typeset h1,
+.md-typeset h2,
+.md-typeset h3 {
+  font-family: "Courier Prime", ui-monospace, monospace;
+  letter-spacing: -0.035em;
+}
+
+.md-typeset {
+  font-size: 1rem;
+  line-height: 1.75;
+}
+
+.md-typeset h1 {
+  color: #14171c;
+  font-weight: 700;
+}
+
+.md-typeset a {
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.18em;
+}
+
+.md-typeset pre > code,
+.md-typeset code {
+  border-radius: 2px;
+}
+
+.md-sidebar,
+.md-search,
+.md-footer {
+  font-family: "Atkinson Hyperlegible Next", system-ui, sans-serif;
+}
+
+.md-footer {
+  background: #1c2027;
+}
+
+@media (min-width: 76.25em) {
+  .md-grid { max-width: 86rem; }
+}

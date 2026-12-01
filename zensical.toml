@@ -1,0 +1,60 @@
+[project]
+site_name = "Sushen's Field Notes"
+site_url = "https://www.sushen.dev/notes/"
+site_description = "Engineering, applied AI, research and systems notes by Sushen Yadav."
+site_author = "Sushen Yadav"
+docs_dir = "src/content/notes"
+site_dir = "_site/notes"
+copyright = "Sushen Yadav · Mumbai, India"
+use_directory_urls = true
+exclude_docs = "notes.json"
+draft_docs = "drafts/"
+extra_css = ["stylesheets/extra.css"]
+nav = [
+  { "Field Notes" = "index.md" },
+  { "Applied AI" = [
+    { "Reimagining UX testing with AI personas" = "personaite.md" },
+  ] },
+  { "Agent Systems" = [
+    { "Write gates and agent memory architecture" = "agent-memory-write-gates.md" },
+  ] },
+  { "Research" = [
+    { "Physics-informed attention for radar nowcasting" = "physics-informed-nowcasting.md" },
+    { "Presenting physics-informed ML at the Met Office" = "met-office-presentation.md" },
+  ] },
+  { "Engineering Practice" = [
+    { "What 500 problems and a 200-day streak taught me" = "leetcode-consistency.md" },
+  ] },
+  { "Back to sushen.dev" = "https://www.sushen.dev/" },
+]
+
+[project.extra]
+homepage = "https://www.sushen.dev/"
+
+[project.theme]
+language = "en"
+font = false
+features = [
+  "navigation.instant",
+  "navigation.tracking",
+  "navigation.path",
+  "navigation.top",
+  "search.highlight",
+  "content.code.copy",
+  "toc.follow",
+]
+
+[project.theme.palette]
+scheme = "default"
+primary = "custom"
+accent = "custom"
+
+[project.theme.icon]
+logo = "lucide/notebook-pen"
+
+[project.markdown_extensions]
+pymdownx.highlight.anchor_linenums = true
+pymdownx.highlight.line_spans = "__span"
+pymdownx.highlight.pygments_lang_class = true
+pymdownx.inlinehilite = {}
+pymdownx.superfences = {}

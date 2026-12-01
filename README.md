@@ -1,17 +1,26 @@
 # sushen.dev
 
-Personal research and portfolio website built with [Eleventy](https://www.11ty.dev/) and deployed as static files on Vercel.
+Personal research and portfolio website built with [Eleventy](https://www.11ty.dev/), with a searchable [Zensical](https://zensical.org/) wiki for Field Notes, and deployed as static files on Vercel.
 
 ## Local development
 
-Requirements: Node.js 22 or newer and npm.
+Requirements: Node.js 22 or newer, npm and [uv](https://docs.astral.sh/uv/).
 
 ```sh
 npm ci
+uv sync
 npm run dev
 ```
 
 Open <http://localhost:4173>. The development server watches content and templates and rebuilds automatically.
+
+To preview the Zensical notes wiki with live reload, run this in a second terminal:
+
+```sh
+npm run dev:wiki
+```
+
+Open <http://localhost:8000>. The production build combines Eleventy and Zensical into the same `_site/` output.
 
 Before pushing a change, run the production build:
 
@@ -35,14 +44,12 @@ Start with this front matter:
 
 ````markdown
 ---
-layout: layouts/note.njk
 title: A clear article title
-date: 2026-08-26
+date: 2026-12-01
 tags: [machine-learning, research]
 readingTime: 5 min
 summary: One sentence shown beneath the article title.
 sourceUrl: https://www.linkedin.com/posts/...
-draft: false
 ---
 
 Write the article here using Markdown.
@@ -62,7 +69,6 @@ Front-matter fields:
 
 | Field | Required | Purpose |
 | --- | --- | --- |
-| `layout` | Yes | Use `layouts/note.njk` for Field Notes. |
 | `title` | Yes | Homepage link and article heading. |
 | `date` | Yes | Sort order and published date, in `YYYY-MM-DD`. |
 | `tags` | Recommended | Topics associated with the note. |
@@ -70,9 +76,9 @@ Front-matter fields:
 | `kind` | Optional | Set to `note` for shorter entries; otherwise it is a post. |
 | `summary` | Recommended | Short article introduction. |
 | `sourceUrl` | Optional | Original LinkedIn post or external source. |
-| `draft` | Optional | Set to `true` to exclude the article from production. |
+After creating the file, add it to the appropriate section of `nav` in `zensical.toml`. Eleventy adds the note to the homepage and sorts notes newest-first; Zensical creates `/notes/<filename>/` with sidebar navigation, client-side search, a table of contents, syntax highlighting and code-copy controls.
 
-Eleventy automatically adds non-draft notes to the homepage, sorts them newest-first and creates `/notes/<filename>/`. Code blocks receive the site styling and an interactive copy button.
+For unpublished work, place the file under `src/content/notes/drafts/`. Zensical excludes that directory from production builds.
 
 ## Other editable content
 
@@ -83,6 +89,8 @@ Eleventy automatically adds non-draft notes to the homepage, sorts them newest-f
 - Homepage structure and visual styling: `src/index.njk`
 - Shareable contact card at `/card/`: `src/card.njk`
 - Article layout: `src/_includes/layouts/note.njk`
+- Notes wiki configuration: `zensical.toml`
+- Notes wiki theme overrides: `src/content/notes/stylesheets/extra.css`
 
 ## CI flow
 
@@ -95,12 +103,12 @@ checkout repository
         ↓
 Node.js 22 + npm cache
         ↓
-npm ci
+uv + npm ci
         ↓
-npm run build
+npm run build (Eleventy → Zensical)
 ```
 
-A failed dependency installation or Eleventy build makes CI fail. Keep a pull request unmerged until this check passes.
+A failed dependency installation, Eleventy build or Zensical build makes CI fail. Keep a pull request unmerged until this check passes.
 
 ## Vercel deployment flow
 
@@ -134,7 +142,7 @@ Vercel serves the generated HTML, CSS, JavaScript and images from its CDN. There
 ## Recommended publishing workflow
 
 1. Create a branch: `git switch -c post/article-slug`.
-2. Add the Markdown file and preview with `npm run dev`.
+2. Add the Markdown file, update `zensical.toml`, and preview the homepage with `npm run dev` and the wiki with `npm run dev:wiki`.
 3. Validate with `npm run build`.
 4. Commit and push the branch.
 5. Open a pull request and review its Vercel preview.
