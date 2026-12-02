@@ -33,6 +33,7 @@ nav = [
 homepage = "/"
 
 [project.theme]
+favicon = "/assets/signature-icon.png"
 custom_dir = "wiki-theme"
 language = "en"
 font = false
