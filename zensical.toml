@@ -19,6 +19,9 @@ nav = [
   { "Agent Systems" = [
     { "Write gates and agent memory architecture" = "agent-memory-write-gates.md" },
   ] },
+  { "Data Engineering" = [
+    { "Label, neighbours, tolerance" = "label-neighbours-tolerance.md" },
+  ] },
   { "Research" = [
     { "Physics-informed attention for radar nowcasting" = "physics-informed-nowcasting.md" },
     { "Presenting physics-informed ML at the Met Office" = "met-office-presentation.md" },

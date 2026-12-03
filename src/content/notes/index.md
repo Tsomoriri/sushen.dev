@@ -18,6 +18,11 @@ Working notes on engineering, applied AI, research and the habits that make tech
 - [Write gates, and why agent memory should scale with facts rather than sessions](agent-memory-write-gates.md)
   — When should an agent keep a fact, update it, or let it expire?
 
+## Data engineering
+
+- [Label, neighbours, tolerance: one mapping for a family of messy spreadsheets](label-neighbours-tolerance.md)
+  — Pulling values out of hand-built Excel templates without a parser per template.
+
 ## Research
 
 - [Physics-informed attention for radar nowcasting](physics-informed-nowcasting.md)
