@@ -15,6 +15,8 @@ Working notes on engineering, applied AI, research and the habits that make tech
 
 ## Agent systems
 
+- [The loop is the risk: where agency comes from in AI systems](the-loop-is-the-risk.md)
+  — Why the harness around a model, not the model's mind, is where to look for risk.
 - [Write gates, and why agent memory should scale with facts rather than sessions](agent-memory-write-gates.md)
   — When should an agent keep a fact, update it, or let it expire?
 
