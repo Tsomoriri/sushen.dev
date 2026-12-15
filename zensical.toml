@@ -18,6 +18,7 @@ nav = [
   ] },
   { "Agent Systems" = [
     { "Write gates and agent memory architecture" = "agent-memory-write-gates.md" },
+    { "Borrowed agency: agent loops as automation chains" = "borrowed-agency-agent-loops.md" },
   ] },
   { "Research" = [
     { "Physics-informed attention for radar nowcasting" = "physics-informed-nowcasting.md" },

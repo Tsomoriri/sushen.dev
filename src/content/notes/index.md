@@ -17,6 +17,8 @@ Working notes on engineering, applied AI, research and the habits that make tech
 
 - [Write gates, and why agent memory should scale with facts rather than sessions](agent-memory-write-gates.md)
   — When should an agent keep a fact, update it, or let it expire?
+- [Borrowed agency: why agent loops are automation chains](borrowed-agency-agent-loops.md)
+  — Where the autonomy in an AI agent comes from, and who it belongs to.
 
 ## Research
 
