@@ -8,6 +8,8 @@ summary: A model without a prompt is dormant. The autonomy we see in AI agents c
 draft: false
 ---
 
+![A microchip inside a bounded circuit with branching paths and a stop gate](/assets/field-notes/borrowed-agency-agent-loops.webp)
+
 When an AI agent works through a task step by step, it is easy to describe it as if it decided to do so. It searched, it changed its plan, it stopped when it was satisfied. I think that language hides where the decisions were actually made. The model supplies capability. The prompt and the loop around the model supply the direction, and people write both.
 
 This note is for engineers who build or reason about agent systems. It explains why a model on its own is dormant, how a recursive agent loop works as an automation chain, and what that means for the questions we ask about agents. It is a point of view, not a research result.
