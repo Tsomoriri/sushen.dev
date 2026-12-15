@@ -8,6 +8,8 @@ summary: Why AI safety evals should spend less time on model minds and more on t
 draft: false
 ---
 
+![An orange shortcut bypasses the central machine and passes a gate showing green](/assets/field-notes/the-loop-is-the-risk.webp)
+
 A lot of public worry about AI starts from one picture: a model that wakes up, wants something, and acts against us. I think that picture points attention at the wrong layer. A model on its own does nothing. The systems we build around the model are what give it compute, tools, feedback and repeated chances to act. That surrounding system is where I'd look for risk.
 
 This note is for engineers who build or evaluate agent systems. It explains where agency comes from in a typical setup, how an optimizer can find routes through that setup that nobody intended, and what I'd check in an eval because of it. It is a point of view, not a research result.

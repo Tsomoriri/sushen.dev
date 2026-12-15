@@ -15,6 +15,8 @@ Working notes on engineering, applied AI, research and the habits that make tech
 
 ## Agent systems
 
+- [Borrowed agency: why agent loops are automation chains](borrowed-agency-agent-loops.md)
+  — Where the autonomy in an AI agent comes from, and who it belongs to.
 - [The loop is the risk: where agency comes from in AI systems](the-loop-is-the-risk.md)
   — Why the harness around a model, not the model's mind, is where to look for risk.
 - [Write gates, and why agent memory should scale with facts rather than sessions](agent-memory-write-gates.md)
