@@ -4,9 +4,10 @@ Personal research and portfolio website built with [Eleventy](https://www.11ty.d
 
 ## Local development
 
-Requirements: Node.js 22 or newer, npm and [uv](https://docs.astral.sh/uv/).
+Requirements: Node.js 26.15.1 (see `.nvmrc`), npm and [uv](https://docs.astral.sh/uv/).
 
 ```sh
+nvm use
 npm ci
 uv sync
 npm run dev
@@ -101,7 +102,7 @@ push or pull request
         ↓
 checkout repository
         ↓
-Node.js 22 + npm cache
+Node.js from .nvmrc + npm cache
         ↓
 uv + npm ci
         ↓
